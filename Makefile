@@ -23,7 +23,7 @@ BUILD := build
 .PHONY: all run install-deps install-pyinstaller \
         check clean help version build build-clean
 
-all: run
+all: build
 
 run:
 	$(PYTHON) $(MAIN)
